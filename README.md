@@ -13,6 +13,7 @@ Repositório do curso **FJU Dev**, com o material das aulas: slides, material de
 | 02 | [Redes de Computadores e Internet](aula-02-redes-e-internet/) | IP, cliente/servidor, HTTP, DNS, URL, HTML/CSS/JS |
 | 03 | [Pensamento Computacional e Linguagens](aula-03-pensamento-computacional-e-linguagens/) | Algoritmos, variáveis, condicionais (if/else), laços, primeiro programa em Python |
 | 04 | [Exercícios para casa](aula-04-exercicios-casa/) | Executar, pesquisar e explicar como cada programa funciona |
+| 05 | [Lógica de Programação II](aula-05-logica-de-programacao-ii/) | Decisões (if/elif/else), comparações, laços while e for, recuo; exercícios em grupo |
 
 ## Organização de cada aula
 
