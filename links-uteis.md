@@ -9,3 +9,4 @@ Vídeos recomendados para acompanhar o curso **FJU Dev**, na ordem sugerida.
 5. [O Gato de Schrödinger Explicado](https://youtu.be/Z4uIBLHs3_E) (Ciência Todo Dia)
 6. [Computadores Quânticos Explicados](https://youtu.be/92eSz2X0AlU) (Ciência Todo Dia)
 7. [Por Dentro Da Fábrica De Chips Mais Limpa Que Uma Sala De Cirurgia](https://youtu.be/lpIPdnlid9w) (Insider Português)
+8. [Problem Set – Exercícios de programação](https://leetcode.com/problemset/) (LeetCode)
