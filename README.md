@@ -14,6 +14,7 @@ Repositório do curso **FJU Dev**, com o material das aulas: slides, material de
 | 03 | [Pensamento Computacional e Linguagens](aula-03-pensamento-computacional-e-linguagens/) | Algoritmos, variáveis, condicionais (if/else), laços, primeiro programa em Python |
 | 04 | [Exercícios para casa](aula-04-exercicios-casa/) | Executar, pesquisar e explicar como cada programa funciona |
 | 05 | [Lógica de Programação II](aula-05-logica-de-programacao-ii/) | Decisões (if/elif/else), comparações, laços while e for, recuo; exercícios em grupo |
+| 06 | [Funções](aula-06-funcoes/) | Criar funções com `def`, `return`, parâmetros; funções com condições, laços e `random` |
 
 ## Organização de cada aula
 
