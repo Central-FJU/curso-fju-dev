@@ -37,6 +37,10 @@ o último indica o tipo: `0` = slides da aula, `1` em diante = material de apoio
 
 Vídeos recomendados para acompanhar o curso: [links-uteis.md](links-uteis.md)
 
+## Literatura recomendada
+
+Livros e leituras para a equipe e os alunos, organizados por aula: [literatura-recomendada.md](literatura-recomendada.md)
+
 ## Pré-requisitos
 
 Para os exercícios em Python, use **uma** das opções:
