@@ -19,6 +19,7 @@ sem medo de estragar o projeto e mostrar o seu trabalho para o mundo.
 | Tipo | Arquivo |
 |------|---------|
 | Slides | [070-Dominando-Git-e-GitHub.pdf](slides/070-Dominando-Git-e-GitHub.pdf) |
+| Manual | [Como criar uma conta no GitHub](material-de-apoio/como-criar-conta-no-github.md) |
 
 ## Comandos úteis (cheat sheet)
 

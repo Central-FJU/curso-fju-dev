@@ -8,8 +8,12 @@ O Git precisa saber quem está fazendo os commits:
 
 ```bash
 git config --global user.name "Seu Nome"
-git config --global user.email "o-email-da-sua-conta-do-github"
+git config --global user.email "numeros+seu-usuario@users.noreply.github.com"
 ```
+
+Use o e-mail privado `@users.noreply.github.com` que aparece em **Settings → Emails** (veja o passo 6
+do [manual de criação de conta](../../../material-de-apoio/como-criar-conta-no-github.md)). Assim o seu
+e-mail pessoal não fica público nos commits.
 
 ## 2. Criar o repositório no GitHub
 

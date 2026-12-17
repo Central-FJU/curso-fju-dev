@@ -11,7 +11,8 @@ usuário**, o arquivo `README.md` desse repositório aparece como a página inic
 
 ## Passo a passo
 
-1. Crie a sua conta no [GitHub](https://github.com).
+1. Crie a sua conta no [GitHub](https://github.com) seguindo o
+   [manual "Como criar uma conta no GitHub"](../../material-de-apoio/como-criar-conta-no-github.md).
    **Dica:** escolha um nome de usuário profissional. Evite apelidos: ele faz parte do seu currículo.
 2. Crie o repositório "secreto": um repositório **público** com o mesmo nome do seu usuário
    (`seu-usuario/seu-usuario`).
