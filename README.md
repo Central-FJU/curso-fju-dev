@@ -15,6 +15,7 @@ Repositório do curso **FJU Dev**, com o material das aulas: slides, material de
 | 04 | [Exercícios para casa](aula-04-exercicios-casa/) | Executar, pesquisar e explicar como cada programa funciona |
 | 05 | [Lógica de Programação II](aula-05-logica-de-programacao-ii/) | Decisões (if/elif/else), comparações, laços while e for, recuo; exercícios em grupo |
 | 06 | [Funções](aula-06-funcoes/) | Criar funções com `def`, `return`, parâmetros; funções com condições, laços e `random` |
+| 07 | [Git e GitHub](aula-07-git-e-github/) | Versionamento, Git vs. GitHub, add/commit/push, branches, perfil profissional |
 
 ## Organização de cada aula
 
