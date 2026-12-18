@@ -10,3 +10,4 @@ Vídeos recomendados para acompanhar o curso **FJU Dev**, na ordem sugerida.
 6. [Computadores Quânticos Explicados](https://youtu.be/92eSz2X0AlU) (Ciência Todo Dia)
 7. [Por Dentro Da Fábrica De Chips Mais Limpa Que Uma Sala De Cirurgia](https://youtu.be/lpIPdnlid9w) (Insider Português)
 8. [Problem Set – Exercícios de programação](https://leetcode.com/problemset/) (LeetCode)
+9. [GIT: Minicurso para Você Sair do Zero! (Aprenda em 45 Minutos)](https://youtu.be/ts-H3W1uLMM) (Código Fonte TV)
